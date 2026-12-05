@@ -3,7 +3,7 @@
 """
 Created on Wed Feb 21 14:27:27 2024
 
-@author: lahtine9
+@author: ktlhtn
 """
 
 import tgt
